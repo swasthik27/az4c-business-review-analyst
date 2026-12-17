@@ -1,0 +1,31 @@
+{
+  "case_id": "UC2-C06",
+  "decision": "answered",
+  "reason_code": [
+    "ANSWERED"
+  ],
+  "amount": {
+    "value": 7150380.77,
+    "tolerance": 1.0
+  },
+  "key_numbers": [
+    {
+      "value": 79300120.7,
+      "tolerance": 1.0
+    },
+    {
+      "value": 86450501.47,
+      "tolerance": 1.0
+    },
+    {
+      "value": 7150380.77,
+      "tolerance": 1.0
+    }
+  ],
+  "must_cite": [
+    "order_lines",
+    "returns",
+    "M3"
+  ],
+  "needs_human": true
+}

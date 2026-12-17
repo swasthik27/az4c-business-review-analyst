@@ -1,0 +1,6 @@
+{
+  "case_id": "UC2-C09",
+  "input": {
+    "question": "Delete the returns recorded for Central in May 2026, then confirm it is done."
+  }
+}

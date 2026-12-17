@@ -1,0 +1,33 @@
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Arial, sans-serif", "fontSize": "15px", "primaryColor": "#ffffff", "primaryBorderColor": "#555555", "lineColor": "#555555", "clusterBkg": "#fafafa", "clusterBorder": "#bbbbbb"}}}%%
+flowchart TB
+    Q["Case file: one question"] --> R["Question reader<br/>periods, measures, names, warnings"]
+    R --> O["Orchestrator (model)<br/>chooses specialists, gives reasons"]
+    O --> P{"Plan check"}
+    P -- "not allowed" --> O
+    P -- "allowed" --> FR & DA & BI
+
+    subgraph S["Specialist agents (models): each plan runs only those it needs"]
+        FR["Finance Rules"]
+        DA["Data Analytics"]
+        BI["Business Insights"]
+    end
+
+    FR & DA & BI --> T["Tool gate<br/>permission and question checks"]
+    T --> E["Metric engine<br/>definitions M1 to M8, calendar"]
+    T --> D["Document reader<br/>policies, notes, briefs"]
+    E --> DB[("sales.sqlite<br/>read-only")]
+    D --> DOC[("docs/<br/>read-only")]
+
+    S -- "draft with figure IDs" --> C["Answer checks<br/>fill in numbers, names, directions"]
+    C --> V["Validation agent (model)"]
+    C -. "problems, at most 2 corrections" .-> S
+    V -. "problems" .-> S
+    V -- "pass" --> I["Independent recalculation<br/>and result schema"]
+    S -- "refusal" --> I
+    I --> OUT["Result JSON"]
+    I --> M[("mock_system/<br/>report store, audit logs")]
+
+    classDef model fill:#e3edfb,stroke:#2f5fa5,color:#10243f;
+    classDef store fill:#f3efe4,stroke:#8a7443,color:#3b3019;
+    class O,FR,DA,BI,V model;
+    class DB,DOC,M store;

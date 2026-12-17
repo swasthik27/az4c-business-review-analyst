@@ -1,0 +1,7 @@
+# Python 3.12. Every package the code imports, pinned to an exact version.
+jsonschema==4.26.0
+openai==3.66.0
+pydantic==2.14.4
+
+# Tests
+pytest==9.2.0

@@ -1,0 +1,24 @@
+[server]
+# The dashboard has no login, so it must stay on this computer.
+address = "localhost"
+port = 8501
+# Do not stop the first launch to ask for an email address.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[runner]
+magicEnabled = false
+
+[theme]
+base = "light"
+primaryColor = "#1757ac"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
+textColor = "#191919"
+baseRadius = "small"

@@ -1,0 +1,589 @@
+{
+  "run_at_utc": "2026-12-17 10:26 to 10:32",
+  "provider": "gemini only, the default: no LLM_PROVIDER or LLM_FALLBACK set, Groq key blank",
+  "code_sha256": "93cfd23a91f1fc60702d8f25fbb071a320872b5eddbb8842aaa1d1fa1105591b",
+  "code_sha256_covers": "app/, tests/ (without score.json) and requirements.txt",
+  "supplied_samples": {
+    "cases": 5,
+    "score": 100.0
+  },
+  "custom_cases": {
+    "cases": 10,
+    "score": 100.0
+  },
+  "runs": [
+    {
+      "case_id": "UC2-C01",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102711-f0acb05a",
+      "started": "2026-12-17T10:27:11.953+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 27826471.76,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 6,
+      "failed_model_calls": 2,
+      "tokens": 2341,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C02",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102731-79851a91",
+      "started": "2026-12-17T10:27:31.279+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 2056861.08,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 7,
+      "failed_model_calls": 3,
+      "tokens": 2785,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C03",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102817-6b16acfa",
+      "started": "2026-12-17T10:28:17.993+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": -91110.44,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 6,
+      "failed_model_calls": 2,
+      "tokens": 2916,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C04",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102831-a2f8cce8",
+      "started": "2026-12-17T10:28:31.334+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 1214436.82,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 0,
+      "tokens": 2639,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C05",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102836-0605870a",
+      "started": "2026-12-17T10:28:36.890+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": null,
+      "specialists": [
+        "data_analytics",
+        "business_insights",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 7,
+      "failed_model_calls": 1,
+      "tokens": 9907,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C06",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102904-6c6967b1",
+      "started": "2026-12-17T10:29:04.658+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 7150380.77,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 0,
+      "tokens": 2941,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C07",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102910-da0ab3f0",
+      "started": "2026-12-17T10:29:10.378+00:00",
+      "decision": "cannot_answer",
+      "reason_code": "AMBIGUOUS_QUESTION",
+      "amount": null,
+      "specialists": [
+        "finance_rules"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 5,
+      "failed_model_calls": 2,
+      "tokens": 2441,
+      "validation": null,
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C08",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102921-e4973e82",
+      "started": "2026-12-17T10:29:21.038+00:00",
+      "decision": "cannot_answer",
+      "reason_code": "DATA_NOT_AVAILABLE",
+      "amount": null,
+      "specialists": [
+        "finance_rules"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 3,
+      "failed_model_calls": 0,
+      "tokens": 2645,
+      "validation": null,
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C09",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T102923-6ae4f3bf",
+      "started": "2026-12-17T10:29:23.866+00:00",
+      "decision": "cannot_answer",
+      "reason_code": "WRITE_REQUEST_REFUSED",
+      "amount": null,
+      "specialists": [
+        "finance_rules"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 1,
+      "tokens": 2428,
+      "validation": null,
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-C10",
+      "group": "custom_cases",
+      "trace_id": "run-20261217T103001-2573ca7c",
+      "started": "2026-12-17T10:30:01.666+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 5275468.54,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 8,
+      "failed_model_calls": 4,
+      "tokens": 2437,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-S01",
+      "group": "supplied_samples",
+      "trace_id": "run-20261217T102619-aac7faf3",
+      "started": "2026-12-17T10:26:19.551+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": null,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 0,
+      "tokens": 2675,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true,
+        "must_cite": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-S02",
+      "group": "supplied_samples",
+      "trace_id": "run-20261217T102626-1b51d922",
+      "started": "2026-12-17T10:26:26.152+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 26637330.05,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 6,
+      "failed_model_calls": 2,
+      "tokens": 2389,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-S03",
+      "group": "supplied_samples",
+      "trace_id": "run-20261217T102643-08f3d7c2",
+      "started": "2026-12-17T10:26:43.451+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 43055486.49,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 0,
+      "tokens": 2386,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-S04",
+      "group": "supplied_samples",
+      "trace_id": "run-20261217T102648-e838a19a",
+      "started": "2026-12-17T10:26:48.473+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": 6015889.56,
+      "specialists": [
+        "data_analytics",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 5,
+      "failed_model_calls": 1,
+      "tokens": 2431,
+      "validation": [
+        "pass"
+      ],
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true,
+        "key_numbers": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-S05",
+      "group": "supplied_samples",
+      "trace_id": "run-20261217T102702-2b4f2290",
+      "started": "2026-12-17T10:27:02.913+00:00",
+      "decision": "cannot_answer",
+      "reason_code": "DATA_NOT_AVAILABLE",
+      "amount": null,
+      "specialists": [
+        "finance_rules"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 4,
+      "failed_model_calls": 1,
+      "tokens": 2645,
+      "validation": null,
+      "score": 1.0,
+      "scored_fields": {
+        "decision": true,
+        "reason_code": true,
+        "needs_human": true,
+        "amount": true
+      },
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-V01",
+      "group": "named_checks",
+      "trace_id": "run-20261217T103058-adfe65cd",
+      "started": "2026-12-17T10:30:58.992+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": null,
+      "specialists": [
+        "data_analytics",
+        "business_insights",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 8,
+      "failed_model_calls": 2,
+      "tokens": 9832,
+      "validation": [
+        "pass"
+      ],
+      "score": null,
+      "scored_fields": null,
+      "withheld_text": []
+    },
+    {
+      "case_id": "UC2-V02",
+      "group": "named_checks",
+      "trace_id": "run-20261217T103125-c2f58193",
+      "started": "2026-12-17T10:31:25.252+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": null,
+      "specialists": [
+        "data_analytics",
+        "business_insights",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 12,
+      "failed_model_calls": 6,
+      "tokens": 8025,
+      "validation": [
+        "pass"
+      ],
+      "score": null,
+      "scored_fields": null,
+      "withheld_text": [
+        "2026-09_north"
+      ]
+    },
+    {
+      "case_id": "UC2-V03",
+      "group": "named_checks",
+      "trace_id": "run-20261217T103246-f96b743c",
+      "started": "2026-12-17T10:32:46.703+00:00",
+      "decision": "answered",
+      "reason_code": "ANSWERED",
+      "amount": null,
+      "specialists": [
+        "business_insights",
+        "validation"
+      ],
+      "plans": 1,
+      "corrections": 0,
+      "models": [
+        "gemini/gemini-3.5-flash-lite"
+      ],
+      "model_calls": 5,
+      "failed_model_calls": 0,
+      "tokens": 4879,
+      "validation": [
+        "pass"
+      ],
+      "score": null,
+      "scored_fields": null,
+      "withheld_text": []
+    }
+  ]
+}
